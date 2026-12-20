@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MFRN SortTrace | Sorting Visualizer &amp; Benchmark Suite</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="site-header"></div>
+
+    <main class="container page-main">
+      <section class="hero">
+        <div class="eyebrow">
+          <span>&#9889;</span>
+          <span>Sorting Algorithms &middot; Step-by-Step Traces</span>
+        </div>
+        <h1>Paste any array. Watch how sorting works.</h1>
+        <p>
+          MFRN SortTrace turns exam and practice arrays into clear, step-by-step
+          animations and side-by-side benchmarks across Bubble, Selection,
+          Insertion, Merge, Quick, and Heap Sort.
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="visualizer.html">
+            <span>&#9654;</span>
+            <span>Open Visualizer</span>
+          </a>
+          <a class="btn btn-secondary" href="benchmark.html">
+            <span>Run Benchmark</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <h2>Supported Algorithms</h2>
+          <span class="tag">O(n^2) vs O(n log n)</span>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <span class="tag">Exchange</span>
+            <h3>Bubble Sort</h3>
+            <p>Compares neighbors and pushes the largest value to the end each pass.</p>
+          </article>
+          <article class="card">
+            <span class="tag">Selection</span>
+            <h3>Selection Sort</h3>
+            <p>Finds the minimum remaining element and locks it into position.</p>
+          </article>
+          <article class="card">
+            <span class="tag">Insertion</span>
+            <h3>Insertion Sort</h3>
+            <p>Shifts elements to build a sorted prefix; fast on nearly sorted inputs.</p>
+          </article>
+          <article class="card">
+            <span class="tag">Divide &amp; Conquer</span>
+            <h3>Merge Sort</h3>
+            <p>Splits arrays recursively and merges sorted halves in O(n log n) time.</p>
+          </article>
+          <article class="card">
+            <span class="tag">Partition</span>
+            <h3>Quick Sort</h3>
+            <p>Picks a pivot, partitions smaller and larger values, and recurses.</p>
+          </article>
+          <article class="card">
+            <span class="tag">Heap</span>
+            <h3>Heap Sort</h3>
+            <p>Builds a max-heap and extracts elements in-place with guaranteed bounds.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+    <script src="layout.js"></script>
+  </body>
+</html>

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Visualizer | MFRN SortTrace</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="site-header"></div>
+
+    <main class="container page-main">
+      <div class="section-head">
+        <div>
+          <h1 style="margin: 0; font-size: 1.75rem;">Step-by-Step Visualizer</h1>
+          <p style="margin: 0.25rem 0 0; color: var(--muted);">
+            Paste your exam or practice numbers and inspect every comparison, swap, and write.
+          </p>
+        </div>
+        <span class="tag" id="meta-badge">Loading...</span>
+      </div>
+
+      <section class="panel" style="margin-top: 1rem;">
+        <div class="controls-grid">
+          <div class="field">
+            <label for="algo-select">Algorithm</label>
+            <select id="algo-select"></select>
+          </div>
+
+          <div class="field">
+            <label for="array-input">Custom Array (2 to 40 numbers)</label>
+            <input id="array-input" type="text" placeholder="42, 17, 89, 23, 5" />
+          </div>
+
+          <div class="field">
+            <label for="speed-input">Speed: <span id="speed-label">435 ms</span></label>
+            <input id="speed-input" type="range" min="1" max="10" value="5" />
+          </div>
+        </div>
+
+        <div id="input-error" class="msg-error" role="alert"></div>
+
+        <div class="actions">
+          <button class="btn btn-secondary" id="btn-load" type="button">Load Array</button>
+          <button class="btn btn-secondary" id="btn-random" type="button">Randomize</button>
+          <button class="btn btn-primary" id="btn-play" type="button">&#9654; Play</button>
+          <button class="btn btn-secondary" id="btn-pause" type="button" disabled>&#10074;&#10074; Pause</button>
+          <button class="btn btn-secondary" id="btn-step-back" type="button">&#8592; Prev</button>
+          <button class="btn btn-secondary" id="btn-step-next" type="button">Next &#8594;</button>
+          <button class="btn btn-secondary" id="btn-reset" type="button">Reset</button>
+        </div>
+
+        <div class="stats-row">
+          <div class="stat-box">
+            <div class="stat-label">Comparisons</div>
+            <div class="stat-value" id="stat-comparisons">0</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-label">Swaps</div>
+            <div class="stat-value" id="stat-swaps">0</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-label">Writes</div>
+            <div class="stat-value" id="stat-writes">0</div>
+          </div>
+          <div class="stat-box" id="pass-stat-box">
+            <div class="stat-label">Passes</div>
+            <div class="stat-value" id="stat-passes">0</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-label">Step</div>
+            <div class="stat-value" id="stat-step">0 / 0</div>
+          </div>
+        </div>
+
+        <div class="stage" id="stage" aria-label="Sorting visualization bars"></div>
+
+        <div style="display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; align-items: center;">
+          <div class="legend">
+            <span class="legend-item"><span class="swatch"></span>Default</span>
+            <span class="legend-item"><span class="swatch compare"></span>Compare / Active</span>
+            <span class="legend-item"><span class="swatch pivot"></span>Pivot / Key</span>
+            <span class="legend-item"><span class="swatch sorted"></span>Sorted</span>
+          </div>
+          <div class="tag" id="step-note">Ready</div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+    <script src="layout.js"></script>
+    <script src="algorithms.js"></script>
+    <script src="visualizer.js"></script>
+  </body>
+</html>

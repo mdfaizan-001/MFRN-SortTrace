@@ -1,0 +1,31 @@
+# MFRN SortTrace
+
+A multi-page sorting visualizer and benchmark suite built with plain HTML, CSS, and vanilla JavaScript.
+
+## Algorithms Included
+- Bubble Sort (includes pass count tracking in Visualizer)
+- Selection Sort
+- Insertion Sort
+- Merge Sort
+- Quick Sort
+- Heap Sort
+
+## Project Structure
+- `index.html` — Landing page and quick navigation
+- `visualizer.html` — Step-by-step bar visualizer with custom array input and live counters
+- `visualizer.js` — Playback controller (Play, Pause, Prev, Next, Reset, speed slider, Enter-to-load, and Bubble Sort-only `Passes` card visibility)
+- `algorithms.js` — Deterministic event tracers recording comparisons, swaps, writes, and Bubble Sort passes
+- `benchmark.html` — Multi-distribution benchmark suite with ranked results and JSON export
+- `benchmark.js` — Benchmark runner using median execution times and `.json` download support
+- `about.html` — User guide covering how to use SortTrace and the difference between Visualizer and Benchmark
+- `layout.js` — Shared header navigation and MFRN footer injection
+- `style.css` — Light-theme responsive layout, zero-overlap bar stage, and table styles
+
+## How to Use
+1. Open `index.html` in a browser (or serve the folder with a local static server).
+2. **Visualizer:** Enter 2 to 40 numbers (comma- or space-separated) and press `Load Array` or `Enter`, choose an algorithm, adjust speed, and step through moves. `Passes` appears only for Bubble Sort.
+3. **Benchmark:** Select an input distribution (`random`, `nearly_sorted`, `reverse`, `duplicates`) and array size (`n`), click `Run Benchmark`, and use `Export JSON` to save the ranked report.
+4. **Guide:** Open `about.html` for a quick reference on usage and mode differences.
+
+## Author
+Mohammad Faizan (MFRN)

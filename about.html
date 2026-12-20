@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guide | MFRN SortTrace</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="site-header"></div>
+
+    <main class="container page-main">
+      <section class="hero">
+        <div class="eyebrow">
+          <span>&#9432;</span>
+          <span>User Guide &middot; MFRN SortTrace</span>
+        </div>
+        <h1>How to Use MFRN SortTrace</h1>
+        <p>
+          A straightforward guide to testing custom arrays, stepping through
+          sorting moves, and comparing algorithm benchmarks.
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="visualizer.html">
+            <span>&#9654;</span>
+            <span>Open Visualizer</span>
+          </a>
+          <a class="btn btn-secondary" href="benchmark.html">
+            <span>Open Benchmark</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <h2>How to Use SortTrace</h2>
+          <span class="tag">4 Simple Steps</span>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <span class="tag">Step 1</span>
+            <h3>Load Your Array</h3>
+            <p>
+              Enter comma- or space-separated numbers on the Visualizer page and
+              click Load Array, or use Randomize to generate a fresh test set.
+            </p>
+          </article>
+          <article class="card">
+            <span class="tag">Step 2</span>
+            <h3>Choose an Algorithm</h3>
+            <p>
+              Pick Bubble, Selection, Insertion, Merge, Quick, or Heap Sort, then
+              adjust the speed slider to match your pace.
+            </p>
+          </article>
+          <article class="card">
+            <span class="tag">Step 3</span>
+            <h3>Play or Step Through</h3>
+            <p>
+              Click Play for continuous animation, or use Prev and Next to
+              inspect each comparison, swap, and write one move at a time.
+            </p>
+          </article>
+          <article class="card">
+            <span class="tag">Step 4</span>
+            <h3>Read the Counters</h3>
+            <p>
+              Track Comparisons, Swaps, Writes, and the current step note to see
+              how efficiently the selected algorithm handles your input.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <h2>What Are Visualizer and Benchmark?</h2>
+          <span class="tag">Feature Guide</span>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <span class="tag">Visualizer</span>
+            <h3>What It Does</h3>
+            <p>
+              Animates one algorithm on one array using bars so you can clearly
+              see when elements are compared, shifted, pivoted, or locked in
+              place.
+            </p>
+          </article>
+          <article class="card">
+            <span class="tag">Benchmark</span>
+            <h3>What It Does</h3>
+            <p>
+              Runs all six algorithms against Random, Nearly Sorted, Reverse
+              Sorted, and Duplicates inputs to compare median execution time and
+              operation counts.
+            </p>
+          </article>
+          <article class="card">
+            <span class="tag">When to Use Which</span>
+            <h3>Practical Difference</h3>
+            <p>
+              Use Visualizer to learn mechanics and trace exam examples; use
+              Benchmark to see which algorithm stays fastest as input size and
+              shape change.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+    <script src="layout.js"></script>
+  </body>
+</html>
