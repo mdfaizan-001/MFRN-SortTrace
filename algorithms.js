@@ -11,7 +11,6 @@
       timeWorst: "O(n^2)",
       space: "O(1)"
     },
-    
     selection: {
       id: "selection",
       name: "Selection Sort",
@@ -21,7 +20,6 @@
       timeWorst: "O(n^2)",
       space: "O(1)"
     },
-    
     insertion: {
       id: "insertion",
       name: "Insertion Sort",
@@ -31,7 +29,6 @@
       timeWorst: "O(n^2)",
       space: "O(1)"
     },
-    
     merge: {
       id: "merge",
       name: "Merge Sort",
@@ -41,7 +38,6 @@
       timeWorst: "O(n log n)",
       space: "O(n)"
     },
-    
     quick: {
       id: "quick",
       name: "Quick Sort",
@@ -51,7 +47,6 @@
       timeWorst: "O(n^2)",
       space: "O(log n)"
     },
-    
     heap: {
       id: "heap",
       name: "Heap Sort",
@@ -62,7 +57,6 @@
       space: "O(1)"
     }
   };
-
   function createRecorder(initialArray) {
     const arr = initialArray.slice();
     const events = [];
@@ -72,7 +66,6 @@
       writes: 0,
       passes: 0
     };
-
     function push(type, payload) {
       events.push({
         type,
@@ -84,7 +77,6 @@
         ...payload
       });
     }
-
     return {
       arr,
       stats,
@@ -125,7 +117,7 @@
     const { arr } = rec;
     const n = arr.length;
     const sorted = new Set();
-
+    
     for (let i = 0; i < n - 1; i += 1) {
       rec.stats.passes = i + 1;
       let swapped = false;
@@ -140,14 +132,12 @@
       rec.markSorted(Array.from(sorted), `Pass ${i + 1} complete`);
       if (!swapped) break;
     }
-
     for (let k = 0; k < n; k += 1) sorted.add(k);
     rec.finish(
       `Bubble Sort finished in ${rec.stats.passes} pass${rec.stats.passes === 1 ? "" : "es"}`
     );
     return { meta: ALGORITHM_META.bubble, stats: rec.stats, events: rec.events, result: rec.arr };
   }
-
   function traceSelectionSort(input) {
     const rec = createRecorder(input);
     const { arr } = rec;
@@ -168,12 +158,10 @@
       sorted.add(i);
       rec.markSorted(Array.from(sorted), `Index ${i} locked`);
     }
-
     if (n > 0) sorted.add(n - 1);
     rec.finish("Selection Sort finished");
     return { meta: ALGORITHM_META.selection, stats: rec.stats, events: rec.events, result: rec.arr };
   }
-
   function traceInsertionSort(input) {
     const rec = createRecorder(input);
     const { arr } = rec;
@@ -197,7 +185,6 @@
         rec.overwrite(j + 1, key, `Insert key ${key} at index ${j + 1}`);
       }
     }
-
     rec.finish("Insertion Sort finished");
     return { meta: ALGORITHM_META.insertion, stats: rec.stats, events: rec.events, result: rec.arr };
   }
@@ -224,20 +211,17 @@
         }
         k += 1;
       }
-
       while (i < leftPart.length) {
         rec.overwrite(k, leftPart[i], `Flush remaining ${leftPart[i]} at index ${k}`);
         i += 1;
         k += 1;
       }
-
       while (j < rightPart.length) {
         rec.overwrite(k, rightPart[j], `Flush remaining ${rightPart[j]} at index ${k}`);
         j += 1;
         k += 1;
       }
     }
-
     function sortRange(left, right) {
       if (left >= right) return;
       const mid = Math.floor((left + right) / 2);
@@ -253,7 +237,6 @@
     rec.finish("Merge Sort finished");
     return { meta: ALGORITHM_META.merge, stats: rec.stats, events: rec.events, result: rec.arr };
   }
-
   function traceQuickSort(input) {
     const rec = createRecorder(input);
     const { arr } = rec;
