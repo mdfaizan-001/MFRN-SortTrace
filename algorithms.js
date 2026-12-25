@@ -11,6 +11,7 @@
       timeWorst: "O(n^2)",
       space: "O(1)"
     },
+    
     selection: {
       id: "selection",
       name: "Selection Sort",
@@ -20,6 +21,7 @@
       timeWorst: "O(n^2)",
       space: "O(1)"
     },
+    
     insertion: {
       id: "insertion",
       name: "Insertion Sort",
@@ -29,6 +31,7 @@
       timeWorst: "O(n^2)",
       space: "O(1)"
     },
+    
     merge: {
       id: "merge",
       name: "Merge Sort",
@@ -38,6 +41,7 @@
       timeWorst: "O(n log n)",
       space: "O(n)"
     },
+    
     quick: {
       id: "quick",
       name: "Quick Sort",
@@ -47,6 +51,7 @@
       timeWorst: "O(n^2)",
       space: "O(log n)"
     },
+    
     heap: {
       id: "heap",
       name: "Heap Sort",
